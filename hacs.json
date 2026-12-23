@@ -1,0 +1,7 @@
+{
+  "name": "FreshRSS",
+  "render_readme": true,
+  "domains": [
+    "freshrss"
+  ]
+}
