@@ -1,11 +1,18 @@
 {
   "domain": "freshrss",
   "name": "FreshRSS",
-  "codeowners": [],
+  "codeowners": [
+    "@krl22tosh"
+  ],
   "config_flow": true,
-  "dependencies": ["frontend", "http", "panel_custom"],
-  "documentation": "https://freshrss.github.io/FreshRSS/en/developers/06_GoogleReader_API.html",
-  "iot_class": "cloud_polling",
+  "dependencies": [
+    "frontend",
+    "http",
+    "panel_custom"
+  ],
+  "documentation": "https://github.com/krl22tosh/ha-freshrss",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/krl22tosh/ha-freshrss/issues",
   "requirements": [],
-  "version": "1.1.0"
+  "version": "1.1.1"
 }
